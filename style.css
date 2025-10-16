@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f2e2ba;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  margin: 2rem 0;
+  font-size: 3rem;
+  color: #442b48;
+}
+
+/* Winner popup */
+.con {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #f2e2ba;
+  border: 3px solid #442b48;
+  border-radius: 1rem;
+  padding: 2rem 3rem;
+  text-align: center;
+  box-shadow: 0 0 2rem rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+
+.con p {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #442b48;
+  margin-bottom: 1rem;
+}
+
+.hide {
+  display: none;
+}
+
+.container {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+
+.box {
+  height: 18vmin;
+  width: 18vmin;
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+  font-size: 60px;
+  color: #dbff76;
+  background-color: #442b48;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.box:hover:not(:disabled) {
+  background-color: #5a3b5e;
+  transform: scale(1.05);
+}
+
+.box:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+#reset,
+#new {
+  padding: 1rem 2rem;
+  font-size: 1.25rem;
+  background-color: #442b48;
+  color: #dbff76;
+  border-radius: 1rem;
+  border: none;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+#reset:hover,
+#new:hover {
+  background-color: #5a3b5e;
+  transform: scale(1.05);
+}
